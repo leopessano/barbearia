@@ -24,9 +24,71 @@ h1 {
     padding: 0px 10px;
 }
 
+.btnWhatsHeader {
+    display: block;
+    max-width: 200px;
+    margin: auto;
+    margin-top: 20px;
+    padding: 14px 22px;
+    border-radius: 50px;
+    background: var(--verdeWpp);
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 0.8em;
+}
+
 .linhaHeader {
     max-width: 85vw;
     margin: auto;
     color: black;
     border-radius: 40%;
+}
+
+
+
+
+
+/* =========== TABLET ========== */
+
+@media screen and (min-width: 768px) {
+
+    header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    h1 {
+        font-size: 1.9rem;
+    }
+
+    .menu {
+        display: flex;
+        align-items: center;
+        margin: 0;
+    }
+
+    .btnMenu {
+        padding: 0px 8px;
+    }
+
+   .btnWhatsHeader {
+        padding: 10px 10px;
+        margin: 0;
+        margin-left: 15px;
+        font-size: 0.7em;        
+    }
+}
+
+
+
+/* =========== DESKTOP ========== */
+
+@media screen and (min-width: 1024px) {
+
+}
+
+@media screen and (min-width: 1920px) {
+
 }
