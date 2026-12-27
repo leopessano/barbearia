@@ -1,60 +1,59 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Barbearia Exemplo</title>
-<style>
-  * { box-sizing: border-box; margin: 0; }
-  html { scroll-behavior: smooth; }
-  body { font-family: system-ui, sans-serif; background: #141210; color: #f1ebe2; line-height: 1.6; }
-  header { text-align: center; padding: 64px 16px; background: linear-gradient(160deg, #2b2119, #141210); }
-  h1 { font-size: 2.4rem; line-height: 1.1; color: #e0ad5b; }
-  h2 { margin: 32px 0 12px; color: #e0ad5b; }
-  section { max-width: 600px; margin: auto; padding: 0 16px; }
-  .linha { display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; border-bottom: 1px solid #3a332b; }
-  .fotos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-  .fotos div { aspect-ratio: 1; border-radius: 10px; background: #2b2620; display: grid; place-items: center; font-size: 2rem; }
-  .botao { display: inline-block; margin-top: 20px; padding: 14px 22px; border-radius: 8px; background: #1f8f4e; color: #fff; font-weight: 600; text-decoration: none; }
-  footer { text-align: center; padding: 32px 16px; }
-</style>
-</head>
-<body>
-  <!-- TROQUE: nome e frase da barbearia -->
-  <header>
-    <h1>Barbearia Exemplo</h1>
-    <p>Corte e barba no capricho, sem enrolação.</p>
-    <a class="botao whats" target="_blank">Agendar pelo WhatsApp</a>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Barbearia Exemplo</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
 
-  <!-- TROQUE: serviços e preços -->
-  <section>
-    <h2>Serviços</h2>
-    <div class="linha"><span>Corte</span><strong>R$ 35</strong></div>
-    <div class="linha"><span>Barba</span><strong>R$ 25</strong></div>
-    <div class="linha"><span>Corte + barba</span><strong>R$ 55</strong></div>
+  <body>
+    <!-- TROQUE: nome e frase da barbearia -->
+    <header>
+      <h1>Barbearia do Bairro</h1>
+      <nav class="menu">
+        <a class="btnMenu" href="#">Serviços</a>
+        <a class="btnMenu" href="#">Sobre</a>
+        <a class="btnMenu" href="#">Galeria</a>
+        <a class="btnMenu" href="#">Contato</a>
+        <a class="botao whats" target="_blank">Agendar pelo WhatsApp</a>
+      </nav>
+    </header>
 
-    <!-- TROQUE: cada <div> por <img src="foto.jpg" alt="descrição" style="width:100%"> -->
-    <h2>Nossos cortes</h2>
-    <div class="fotos"><div>✂️</div><div>💈</div><div>🪒</div></div>
+    <hr class="linhaHeader" />
 
-    <!-- TROQUE: endereço e horário -->
-    <h2>Onde estamos</h2>
-    <p>Rua Exemplo, 123 - Centro<br>Terça a sábado, das 9h às 19h</p>
-  </section>
+    <!-- TROQUE: serviços e preços -->
+    <section>
+      <h2>Serviços</h2>
+      <div class="linha"><span>Corte</span><strong>R$ 35</strong></div>
+      <div class="linha"><span>Barba</span><strong>R$ 25</strong></div>
+      <div class="linha"><span>Corte + barba</span><strong>R$ 55</strong></div>
 
-  <footer>
-    <a class="botao whats" target="_blank">Agendar pelo WhatsApp</a>
-  </footer>
+      <!-- TROQUE: cada <div> por <img src="foto.jpg" alt="descrição" style="width:100%"> -->
+      <h2>Nossos cortes</h2>
+      <div class="fotos">
+        <div>✂️</div>
+        <div>💈</div>
+        <div>🪒</div>
+      </div>
 
-<script>
-// TROQUE: número da barbearia (55 + DDD + número, só dígitos)
-const TELEFONE = "55XXXXXXXXXXX";
-const mensagem = encodeURIComponent("Olá! Quero agendar um horário.");
+      <!-- TROQUE: endereço e horário -->
+      <h2>Onde estamos</h2>
+      <p>Rua Exemplo, 123 - Centro<br />Terça a sábado, das 9h às 19h</p>
+    </section>
 
-document.querySelectorAll(".whats").forEach(botao => {
-  botao.href = `https://wa.me/${TELEFONE}?text=${mensagem}`;
-});
-</script>
-</body>
+    <footer>
+      <a class="botao whats" target="_blank">Agendar pelo WhatsApp</a>
+    </footer>
+
+    <script>
+      // TROQUE: número da barbearia (55 + DDD + número, só dígitos)
+      const TELEFONE = "55XXXXXXXXXXX";
+      const mensagem = encodeURIComponent("Olá! Quero agendar um horário.");
+
+      document.querySelectorAll(".whats").forEach((botao) => {
+        botao.href = `https://wa.me/${TELEFONE}?text=${mensagem}`;
+      });
+    </script>
+  </body>
 </html>
