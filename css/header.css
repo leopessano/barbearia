@@ -1,7 +1,15 @@
 header {
     text-align: center;
-    padding: 24px 16px;
+    padding: 24px 16px;  
 }
+
+h1 {
+    font-family: var(--fontSpartan);
+    font-size: 2.0rem;
+    line-height: 1.1;
+    color: var(--marrom);
+}
+
 .menu {
     display: block;    
     margin-top: 20px;
@@ -10,9 +18,9 @@ header {
 .btnMenu {
     text-decoration: none;
     color: black;
-    font-family: "Poppins", sans-serif;
+    font-family: var(--fontPoppins);
     font-weight: 200;
-    font-size: 0.8em;
+    font-size: 0.9em;
     padding: 0px 10px;
 }
 
@@ -21,10 +29,4 @@ header {
     margin: auto;
     color: black;
     border-radius: 40%;
-}
-
-h1 {
-    font-size: 2.0rem;
-    line-height: 1.1;
-    color: #2b2620;
 }
