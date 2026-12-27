@@ -1,0 +1,30 @@
+header {
+    text-align: center;
+    padding: 24px 16px;
+}
+.menu {
+    display: block;    
+    margin-top: 20px;
+}
+
+.btnMenu {
+    text-decoration: none;
+    color: black;
+    font-family: "Poppins", sans-serif;
+    font-weight: 200;
+    font-size: 0.8em;
+    padding: 0px 10px;
+}
+
+.linhaHeader {
+    max-width: 85vw;
+    margin: auto;
+    color: black;
+    border-radius: 40%;
+}
+
+h1 {
+    font-size: 2.0rem;
+    line-height: 1.1;
+    color: #2b2620;
+}
