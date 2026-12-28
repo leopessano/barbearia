@@ -93,15 +93,14 @@ h1 {
 
     .btnMenu {
         padding: 0px 20px;
-        font-size: 1.3em;
+        font-size: 1em;
     }
 
    .btnWhatsHeader {
         max-width: 400px;
         padding: 20px 20px;
-        margin: 0;
-        margin-left: 15px;
-        font-size: 1.3em;       
+        margin-left: 0px;
+        font-size: 1em;       
     }
 }
 

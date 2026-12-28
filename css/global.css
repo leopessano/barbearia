@@ -25,3 +25,49 @@ body {
     font-family: system-ui, sans-serif;
     line-height: 1.6;
 }
+
+h2 {
+    margin: 32px 0 12px;
+    color: var(--titulos);
+    font-family: var(--fontPoppins);
+    font-size: 0.6em;
+}
+
+.mainSection {
+    max-width: 600px;
+    margin: auto;
+}
+
+.linha {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 0;
+    border-bottom: 1px solid #3a332b;
+}
+.fotos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+.fotos div {
+    aspect-ratio: 1;
+    border-radius: 10px;
+    background: var(--marrom);
+    display: grid;
+    place-items: center;
+    font-size: 2rem;
+}
+.botao {
+    display: block;
+    max-width: 200px;
+    margin: auto;
+    margin-top: 20px;
+    padding: 14px 22px;
+    border-radius: 50px;
+    background: var(--verdeWpp);
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 0.8em;
+}
