@@ -53,10 +53,6 @@
 
 @media screen and (min-width: 768px) {
 
-    .mainSection {
-        max-width: 900px;
-    }
-
     .hero {                                /* ===== HERO TABLET =====*/
         display: flex;
     }
@@ -70,11 +66,7 @@
 
 @media screen and (min-width: 1024px) {
 
-    .mainSection {                      /* ===== HERO DESKTOP =====*/
-        max-width: 1200px;
-    }
-
-    .heroTitle {
+    .heroTitle {                          /* ===== HERO DESKTOP =====*/
         font-size: 5em;
     }
 

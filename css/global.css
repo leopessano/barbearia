@@ -18,9 +18,11 @@
     box-sizing: border-box;
     margin: 0;
 }
+
 html {
     scroll-behavior: smooth;
 }
+
 body {
     font-family: system-ui, sans-serif;
     line-height: 1.6;
@@ -38,13 +40,6 @@ h2 {
     margin: auto;
 }
 
-.linha {
-    display: flex;
-    justify-content: space-between;
-    gap: 12px;
-    padding: 14px 0;
-    border-bottom: 1px solid #3a332b;
-}
 .fotos {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -70,4 +65,20 @@ h2 {
     font-weight: 600;
     text-decoration: none;
     font-size: 0.8em;
+}
+
+/* =========== TABLET ========== */
+
+@media screen and (min-width: 768px) {
+
+    .mainSection {
+        max-width: 900px;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+
+    .mainSection {                      
+        max-width: 1200px;
+    }
 }

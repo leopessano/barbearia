@@ -1,0 +1,24 @@
+.servicos {
+    padding: 0px 5vw;
+}
+
+
+.cardServico {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 10px;
+    margin-bottom: 10px;
+    border-left: 1px solid #3a332b;
+
+    background-color: #f6f5f2;
+    border-radius: 16px;
+}
+
+.nomeServico {
+    font-weight: bold;
+}
+
+.descricaoServico {
+    font-size: 0.8em;
+}
