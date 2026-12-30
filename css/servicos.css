@@ -2,9 +2,12 @@
     padding: 0px 5vw;
 }
 
+.servicosTitle {
+    margin-bottom: 10px;
+}
 
 .cardServico {
-    display: flex;
+    display: block;
     justify-content: space-between;
     gap: 12px;
     padding: 14px 10px;
@@ -15,10 +18,27 @@
     border-radius: 16px;
 }
 
+.codServico {
+    margin: 0;
+}
+
 .nomeServico {
     font-weight: bold;
 }
 
 .descricaoServico {
     font-size: 0.8em;
+    
+}
+
+
+/* =========== TABLET ========== */
+
+@media screen and (min-width: 768px) {
+
+    .servicosCards {                                /* ===== SERVICOS TABLET =====*/
+        display: grid;        
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
 }
