@@ -70,9 +70,15 @@ h2 {
     }
 }
 
+/* =========== DESKTOP ========== */
+
 @media screen and (min-width: 1024px) {
 
     .mainSection {                      
         max-width: 1200px;
+    }
+
+    h2 {
+        font-size: 0.8em;
     }
 }
