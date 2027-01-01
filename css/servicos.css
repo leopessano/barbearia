@@ -34,12 +34,17 @@
     
 }
 
- .precoServico {
+.precoServico {
+    display: block;
     font-family: var(--fontSpartan);
     font-size: 32px;
-    margin-left: 10px;
-    line-height: 2em;
- }
+    line-height: 1.2;
+    margin-top: 10px;
+}
+
+.cardServico > p:last-child {
+    font-size: 0.8em;
+}
 
 
 /* =========== TABLET ========== */
