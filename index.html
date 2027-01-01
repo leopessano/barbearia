@@ -12,16 +12,16 @@
     <header>
       <h1>Barbearia do Bairro</h1>
       <nav class="menu">
-        <a class="btnMenu" href="#">Serviços</a>
-        <a class="btnMenu" href="#">Sobre</a>
-        <a class="btnMenu" href="#">Galeria</a>
-        <a class="btnMenu" href="#">Contato</a>
+        <a class="btnMenu" href="#servicos">Serviços</a>
+        <a class="btnMenu" href="#sobre">Sobre</a>
+        <a class="btnMenu" href="#galeria">Galeria</a>
+        <a class="btnMenu" href="#contato">Contato</a>
         <a class="botao whats btnWhatsHeader" target="_blank"
           >Agendar pelo WhatsApp</a
         >
       </nav>
     </header>
-    <hr class="linhaHeader" />
+    <hr class="linhaDivisoria" />
 
     <section class="mainSection">
       <section class="hero">
@@ -33,14 +33,14 @@
             relaxar. Sem pressa e sem fila.
           </p>
           <div class="heroBotoes">
-            <a class="heroBtnAgendar" href="#">Agendar horário</a>
-            <a class="heroBtnServicos" href="#">Ver serviços</a>
+            <a class="heroBtnAgendar" href="#agenda">Agendar horário</a>
+            <a class="heroBtnServicos" href="#servicos">Ver serviços</a>
           </div>
         </div>
         <div class="heroImg"></div>
       </section>
 
-      <section class="servicos">
+      <section id="servicos" class="servicos">
         <h2>SERVIÇOS</h2>
         <h3 class="servicosTitle">Escolha o seu atendimento</h3>
         <div class="servicosCards">
@@ -79,7 +79,7 @@
         </div>
       </section>
 
-      <section class="sobre">
+      <section id="sobre" class="sobre">
         <div class="sobreImg"></div>
         <div class="sobreHeader">
           <h2>SOBRE A BARBEARIA</h2>
@@ -95,7 +95,7 @@
           </p>
         </div>
       </section>
-      <section class="galeria">
+      <section id="galeria" class="galeria">
         <div class="galeriaHeader">
           <h2>GALERIA</h2>
           <h3 class="galeriaTitle">Um olhar de perto</h3>
@@ -108,7 +108,7 @@
       </section>
     </section>
 
-    <section class="agenda">
+    <section id="agenda" class="agenda">
       <div class="agendaHeader">
         <h3 class="agendaTitle">Pronto para o seu próximo corte?</h3>
         <p class="agendaText">
@@ -117,12 +117,26 @@
       </div>
       <a class="botao whats agendaBtn" target="_blank">Agendar pelo WhatsApp</a>
     </section>
-
-    <footer>
-      <!-- TROQUE: endereço e horário -->
-      <h2>ONDE ESTAMOS</h2>
-      <p>Rua Exemplo, 123 - Centro<br />Terça a sábado, das 9h às 19h</p>
+    <h3 class="nomeEmpresaFooter">Barbearia do Bairro</h3>
+    <footer id="contato" class="footer">
+      <div class="endereco">
+        <h2>ONDE ESTAMOS</h2>
+        <p>Rua Exemplo, 1234 - Centro</p>
+      </div>
+      <div class="horarios">
+        <h2>HORÁRIO</h2>
+        <p>Segunda a sábado, das 9h às 19h</p>
+      </div>
+      <div class="contato">
+        <h2>CONTATO</h2>
+        <p>(55) 99999-0000</p>
+        <p>@instagramBarbearia</p>
+      </div>
     </footer>
+    <hr class="linhaDivisoria" />
+    <p class="copyright">
+      @ 2027 - Leonardo Pessano. Todos direitos reservados
+    </p>
 
     <script>
       // TROQUE: número da barbearia (55 + DDD + número, só dígitos)
