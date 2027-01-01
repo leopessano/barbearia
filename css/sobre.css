@@ -51,6 +51,7 @@
     }
 
     .sobreImg{
-        height: 400px;    
+        height: auto; 
+        min-height: 400px;
     }
 }
