@@ -24,7 +24,7 @@
 
 .fotoUm{
     width: 100%;
-    height: 250px;    
+    height: 200px;    
     background-image: url(../img/foto1.jpg);
     background-repeat: no-repeat;
     background-size: cover;
@@ -33,7 +33,7 @@
 
 .fotoDois{
     width: 100%;
-    height: 250px;    
+    height: 200px;    
     background-image: url(../img/foto2.jpg);
     background-repeat: no-repeat;
     background-size: cover;
@@ -42,11 +42,11 @@
 
 .fotoTres{
     width: 100%;
-    height: 250px;    
+    height: 200px;    
     background-image: url(../img/foto3.jpg);
     background-repeat: no-repeat;
     background-size: cover;
-    background-position: center;
+    background-position: top;
 }
 
 
@@ -56,5 +56,21 @@
 
     .fotos {                                /* ===== GALERIA TABLET =====*/
             grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* =========== DESKTOP ========== */
+
+@media screen and (min-width: 1024px) {
+    .fotoUm{
+        height: 250px;    
+    }
+
+    .fotoDois{
+        height: 250px;    
+    }
+
+    .fotoTres{
+        height: 250px;    
     }
 }

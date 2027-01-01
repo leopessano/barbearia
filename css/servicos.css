@@ -3,7 +3,10 @@
 }
 
 .servicosTitle {
-    margin-bottom: 10px;
+    font-family: var(--fontSpartan);
+    font-size: 3em;
+    line-height: 0.8em; 
+    margin-bottom: 20px;
 }
 
 .cardServico {
@@ -30,6 +33,13 @@
     font-size: 0.8em;
     
 }
+
+ .precoServico {
+    font-family: var(--fontSpartan);
+    font-size: 32px;
+    margin-left: 10px;
+    line-height: 2em;
+ }
 
 
 /* =========== TABLET ========== */
